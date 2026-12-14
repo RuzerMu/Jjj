@@ -1,0 +1,20 @@
+name: LetterSurvival
+version: ${project.version}
+main: com.example.lettersurvival.LetterSurvivalPlugin
+api-version: '1.21'
+author: CustomPlugin
+description: LetterSurvival for Paper 1.21.11 with starter tools, BossBar timer, weighted letter spin, smooth void clearing, and hourly leaderboard.
+
+commands:
+  lettersurvival:
+    description: Manage or start the Letter Survival challenge.
+    aliases: [ls]
+    usage: /<command> <start|stop|spin|reload>
+
+permissions:
+  lettersurvival.start:
+    description: Allows players to start the Letter Survival challenge.
+    default: true
+  lettersurvival.admin:
+    description: Allows stopping, spinning, and reloading Letter Survival.
+    default: op
